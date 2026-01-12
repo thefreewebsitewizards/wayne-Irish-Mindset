@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+
+<html class="dark scroll-smooth" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Irish Mindset Warrior - Home</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700;800;900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#11d483", 
+              "primary-dark": "#0ea664",
+              "accent-orange": "#E65100",
+              "accent-orange-hover": "#c44400",
+              "background-light": "#f6f8f7",
+              "background-dark": "#10221a",
+              "surface-dark": "#1c2722",
+              "surface-light": "#ffffff",
+            },
+            fontFamily: {
+              "display": ["Lexend", "sans-serif"],
+              "celtic": ["Lexend", "serif"] /* Fallback for Celtic feel using heavy weights */
+            },
+            backgroundImage: {
+               'hero-pattern': "linear-gradient(rgba(16, 34, 26, 0.7) 0%, rgba(16, 34, 26, 0.9) 100%), url('https://placehold.co/1920x1080/10221a/11d483?text=Hero+Image')",
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+          font-variation-settings:
+          'FILL' 1,
+          'wght' 400,
+          'GRAD' 0,
+          'opsz' 24
+        }
+        /* Custom scrollbar for raw grit feel */
+        ::-webkit-scrollbar {
+            width: 10px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #10221a;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #1c2722;
+            border-radius: 5px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #11d483;
+        }
+    </style>
+</head>
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-white font-display overflow-x-hidden">
+<!-- Navbar -->
+<header class="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-background-dark/80 backdrop-blur-md">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex items-center justify-between h-20">
+<!-- Logo -->
+          <div class="flex items-center gap-3">
+            <div class="p-1">
+                <img src="images/logo.jpeg" alt="Irish Mindset Warrior Logo" class="h-12 w-auto rounded-full object-cover border-2 border-primary">
+            </div>
+            <span class="text-white text-xl font-black tracking-tighter uppercase hidden sm:block">Irish Mindset <span class="text-primary">Warrior</span></span>
+          </div>
+<!-- Desktop Nav -->
+<nav class="hidden md:flex items-center gap-8">
+<a class="text-gray-300 hover:text-white text-sm font-semibold uppercase tracking-wide transition-colors" href="#about">About</a>
+<a class="text-gray-300 hover:text-white text-sm font-semibold uppercase tracking-wide transition-colors" href="#coaching">Coaching</a>
+<a class="text-gray-300 hover:text-white text-sm font-semibold uppercase tracking-wide transition-colors" href="#speaking">Speaking</a>
+<a class="text-gray-300 hover:text-white text-sm font-semibold uppercase tracking-wide transition-colors" href="#feed">Feed</a>
+</nav>
+<!-- CTA -->
+<div class="flex items-center gap-4">
+<a href="#join" class="hidden sm:flex bg-accent-orange hover:bg-accent-orange-hover text-white px-6 py-2.5 rounded-full text-sm font-bold uppercase tracking-wide transition-all shadow-lg shadow-orange-900/20 items-center gap-2 group">
+<span>Join Now</span>
+<span class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<!-- Mobile Menu Button -->
+<button id="mobile-menu-btn" class="md:hidden text-white p-2 z-50 relative" onclick="toggleMenu()">
+<span id="menu-icon" class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Mobile Menu Overlay -->
+<div id="mobile-menu" class="hidden fixed inset-0 z-40 bg-[#10221A] h-screen pt-32 px-6 md:hidden transition-all duration-300 flex flex-col items-center">
+    <nav class="flex flex-col gap-8 text-center">
+        <a class="text-3xl text-white font-bold uppercase tracking-widest hover:text-primary transition-colors" href="#about" onclick="toggleMenu()">About</a>
+        <a class="text-3xl text-white font-bold uppercase tracking-widest hover:text-primary transition-colors" href="#coaching" onclick="toggleMenu()">Coaching</a>
+        <a class="text-3xl text-white font-bold uppercase tracking-widest hover:text-primary transition-colors" href="#speaking" onclick="toggleMenu()">Speaking</a>
+        <a class="text-3xl text-white font-bold uppercase tracking-widest hover:text-primary transition-colors" href="#feed" onclick="toggleMenu()">Feed</a>
+        <a href="#join" onclick="toggleMenu()" class="mt-8 bg-accent-orange hover:bg-accent-orange-hover text-white px-8 py-3 rounded-full text-xl font-bold uppercase tracking-wide transition-all shadow-lg shadow-orange-900/20 inline-flex items-center gap-2 group">
+            <span>Join Now</span>
+            <span class="material-symbols-outlined text-xl group-hover:translate-x-1 transition-transform">arrow_forward</span>
+        </a>
+    </nav>
+</div>
+</header>
+<script>
+    function toggleMenu() {
+        const menu = document.getElementById('mobile-menu');
+        const icon = document.getElementById('menu-icon');
+        menu.classList.toggle('hidden');
+        if (menu.classList.contains('hidden')) {
+            icon.textContent = 'menu';
+            document.body.style.overflow = 'auto';
+        } else {
+            icon.textContent = 'close';
+            document.body.style.overflow = 'hidden';
+        }
+    }
+</script>
+<!-- Hero Section -->
+<section class="relative min-h-screen flex items-center justify-center pt-20">
+<!-- Background Image with Overlay -->
+<div class="absolute inset-0 bg-hero-pattern bg-cover bg-center bg-no-repeat z-0" data-alt="Rugged moody Irish green landscape hills cliffs"></div>
+<div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center flex flex-col items-center">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-primary/10 border border-primary/20 text-primary text-xs font-bold uppercase tracking-wider mb-6 animate-fade-in-up">
+<span class="w-2 h-2 rounded-full bg-primary animate-pulse"></span>
+                Accept The Challenge
+            </div>
+<h1 class="text-5xl md:text-7xl lg:text-8xl font-black text-white tracking-tighter leading-tight mb-6 drop-shadow-2xl">
+                UNLEASH YOUR <br/>
+<span class="text-transparent bg-clip-text bg-gradient-to-r from-white to-gray-400">INNER WARRIOR</span>
+</h1>
+<p class="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto mb-10 font-light leading-relaxed">
+                Forge resilience. Master your mind. Conquer your path. Discover the grit and spirit of the Irish Mindset Warrior.
+            </p>
+<div class="flex flex-col sm:flex-row gap-4 w-full justify-center">
+<a href="#join" class="bg-accent-orange hover:bg-accent-orange-hover text-white h-14 px-8 rounded-lg text-base font-bold uppercase tracking-wider transition-all shadow-xl shadow-orange-900/30 flex items-center justify-center gap-2 hover:-translate-y-1">
+                    Join the Journey
+                </a>
+<button class="bg-surface-dark/50 hover:bg-surface-dark border border-white/10 hover:border-primary/50 backdrop-blur-sm text-white h-14 px-8 rounded-lg text-base font-bold uppercase tracking-wider transition-all flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-primary">play_circle</span>
+                    Watch Story
+                </button>
+</div>
+</div>
+<!-- Scroll Indicator -->
+<div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 flex flex-col items-center gap-2 text-gray-400 animate-bounce">
+<span class="text-xs uppercase tracking-widest">Scroll</span>
+<span class="material-symbols-outlined">expand_more</span>
+</div>
+</section>
+<!-- About Section (Light/White contrast block) -->
+<section id="about" class="bg-background-light py-24 relative overflow-hidden scroll-mt-20">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+<!-- Image Side -->
+<div class="relative group">
+<div class="absolute -inset-4 bg-gradient-to-tr from-primary to-accent-orange opacity-20 blur-xl rounded-2xl group-hover:opacity-30 transition-opacity"></div>
+<div class="relative aspect-[4/5] w-full overflow-hidden rounded-2xl shadow-2xl">
+<div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent z-10"></div>
+<img alt="Portrait of a muscular man in workout gear looking determined" class="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700" data-alt="Portrait of a muscular man in workout gear looking determined" src="https://placehold.co/600x800/1c2722/11d483?text=Cian+O'Connor"/>
+<div class="absolute bottom-6 left-6 z-20">
+<p class="text-white font-bold text-lg">Cian O'Connor</p>
+<p class="text-primary text-sm font-medium uppercase tracking-wider">Founder &amp; Head Coach</p>
+</div>
+</div>
+</div>
+<!-- Content Side -->
+<div class="flex flex-col gap-6">
+<div class="flex items-center gap-2">
+<span class="h-px w-12 bg-accent-orange"></span>
+<span class="text-accent-orange font-bold uppercase tracking-widest text-sm">The Man Behind the Mission</span>
+</div>
+<h2 class="text-4xl md:text-5xl font-black text-slate-900 leading-tight">
+                        FROM THE RUGGED HILLS TO THE GLOBAL STAGE
+                    </h2>
+<div class="space-y-4 text-slate-600 text-lg leading-relaxed">
+<p>
+                            The Irish Mindset Warrior isn't just a brand—it's a philosophy forged in fire. Growing up, I learned that the only way over an obstacle is through it.
+                        </p>
+<p>
+                            From professional athletics to overcoming personal tragedy, my journey has been about mastering the self. I've taken the grit of the old country and combined it with modern psychology to build a system that creates unbreakable mental fortitude.
+                        </p>
+<p class="font-bold text-slate-900">
+                            We don't retreat. We reload.
+                        </p>
+</div>
+<div class="pt-4">
+<a class="inline-flex items-center gap-2 text-slate-900 font-bold border-b-2 border-primary pb-1 hover:text-primary transition-colors" href="#">
+                            Read Full Story
+                            <span class="material-symbols-outlined text-sm">arrow_forward</span>
+</a>
+</div>
+<!-- Stats -->
+<div class="grid grid-cols-3 gap-6 pt-8 border-t border-gray-200 mt-4">
+<div>
+<p class="text-3xl font-black text-slate-900">10k+</p>
+<p class="text-sm text-slate-500 font-medium uppercase">Lives Changed</p>
+</div>
+<div>
+<p class="text-3xl font-black text-slate-900">50+</p>
+<p class="text-sm text-slate-500 font-medium uppercase">Countries</p>
+</div>
+<div>
+<p class="text-3xl font-black text-slate-900">100%</p>
+<p class="text-sm text-slate-500 font-medium uppercase">Commitment</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Work With Me Section (Dark Theme Return) -->
+<section id="coaching" class="bg-background-dark py-24 relative scroll-mt-20">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="text-center max-w-3xl mx-auto mb-16">
+<h2 class="text-white text-4xl md:text-5xl font-black mb-4">WORK WITH ME</h2>
+<p class="text-gray-400 text-lg">Choose your battlefield. Whether it's mental, physical, or inspirational, I have a program designed to push your limits.</p>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="group relative bg-surface-dark border border-white/5 rounded-2xl overflow-hidden hover:border-primary/50 transition-all duration-300 hover:-translate-y-2">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-9xl text-primary">psychology</span>
+</div>
+<div class="p-8 flex flex-col h-full relative z-10">
+<div class="w-14 h-14 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-background-dark transition-colors">
+<span class="material-symbols-outlined text-3xl">psychology_alt</span>
+</div>
+<h3 class="text-2xl font-bold text-white mb-3">Mindset Coaching</h3>
+<p class="text-gray-400 mb-8 flex-grow">
+                            Unlock your mental potential. Break through limiting beliefs and build an unbreakable spirit with 1-on-1 guidance tailored to your psyche.
+                        </p>
+<a class="flex items-center justify-between text-white font-bold group-hover:text-primary transition-colors" href="#">
+<span>Start Coaching</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<!-- Card 2 -->
+<div class="group relative bg-surface-dark border border-white/5 rounded-2xl overflow-hidden hover:border-primary/50 transition-all duration-300 hover:-translate-y-2">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-9xl text-primary">fitness_center</span>
+</div>
+<div class="p-8 flex flex-col h-full relative z-10">
+<div class="w-14 h-14 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-background-dark transition-colors">
+<span class="material-symbols-outlined text-3xl">fitness_center</span>
+</div>
+<h3 class="text-2xl font-bold text-white mb-3">Personal Training</h3>
+<p class="text-gray-400 mb-8 flex-grow">
+                            Physical dominance requires discipline. Get custom training programs designed to sculpt the body and forge the will to win.
+                        </p>
+<a class="flex items-center justify-between text-white font-bold group-hover:text-primary transition-colors" href="#">
+<span>Get Strong</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+<!-- Card 3 -->
+<div id="speaking" class="group relative bg-surface-dark border border-white/5 rounded-2xl overflow-hidden hover:border-primary/50 transition-all duration-300 hover:-translate-y-2 scroll-mt-24">
+<div class="absolute top-0 right-0 p-4 opacity-10 group-hover:opacity-20 transition-opacity">
+<span class="material-symbols-outlined text-9xl text-primary">campaign</span>
+</div>
+<div class="p-8 flex flex-col h-full relative z-10">
+<div class="w-14 h-14 rounded-lg bg-primary/10 flex items-center justify-center text-primary mb-6 group-hover:bg-primary group-hover:text-background-dark transition-colors">
+<span class="material-symbols-outlined text-3xl">podium</span>
+</div>
+<h3 class="text-2xl font-bold text-white mb-3">Speaking</h3>
+<p class="text-gray-400 mb-8 flex-grow">
+                            High-energy keynotes that wake audiences up. I bring the fire to corporate events, schools, and conferences worldwide.
+                        </p>
+<a class="flex items-center justify-between text-white font-bold group-hover:text-primary transition-colors" href="#">
+<span>Book Me</span>
+<span class="material-symbols-outlined">arrow_forward</span>
+</a>
+</div>
+<div class="absolute bottom-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</div>
+</div>
+</div>
+</section>
+<!-- Warrior Feed Section -->
+<section id="feed" class="bg-[#0b1612] py-24 scroll-mt-20">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
+<div>
+<h2 class="text-white text-3xl font-black mb-2 uppercase tracking-wide">Warrior Feed</h2>
+<p class="text-gray-400">Daily motivation from the front lines.</p>
+</div>
+<a class="inline-flex items-center gap-2 text-primary font-bold hover:text-white transition-colors" href="#">
+<span class="material-symbols-outlined text-xl">camera_alt</span>
+                    @IrishMindsetWarrior
+                </a>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-1 md:gap-4">
+<!-- Feed Item 1 -->
+<a class="group relative aspect-square overflow-hidden bg-gray-800 rounded-lg" href="#">
+<img alt="Gym weights motivational setup" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-80 group-hover:opacity-100" data-alt="Gym weights motivational setup" src="https://placehold.co/400x400/1c2722/11d483?text=Feed+Item+1"/>
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-6 text-white">
+<div class="flex items-center gap-1"><span class="material-symbols-outlined">favorite</span> 1.2k</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined">mode_comment</span> 45</div>
+</div>
+</a>
+<!-- Feed Item 2 -->
+<a class="group relative aspect-square overflow-hidden bg-gray-800 rounded-lg" href="#">
+<img alt="Foggy irish hills landscape hiking" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-80 group-hover:opacity-100" data-alt="Foggy irish hills landscape hiking" src="https://placehold.co/400x400/1c2722/11d483?text=Feed+Item+2"/>
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-6 text-white">
+<div class="flex items-center gap-1"><span class="material-symbols-outlined">favorite</span> 856</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined">mode_comment</span> 22</div>
+</div>
+</a>
+<!-- Feed Item 3 -->
+<a class="group relative aspect-square overflow-hidden bg-gray-800 rounded-lg" href="#">
+<img alt="Man lifting heavy weights in dark gym" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-80 group-hover:opacity-100" data-alt="Man lifting heavy weights in dark gym" src="https://placehold.co/400x400/1c2722/11d483?text=Feed+Item+3"/>
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-6 text-white">
+<div class="flex items-center gap-1"><span class="material-symbols-outlined">favorite</span> 2.4k</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined">mode_comment</span> 112</div>
+</div>
+</a>
+<!-- Feed Item 4 -->
+<a class="group relative aspect-square overflow-hidden bg-gray-800 rounded-lg" href="#">
+<img alt="Closeup of determined athlete face sweating" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110 opacity-80 group-hover:opacity-100" data-alt="Closeup of determined athlete face sweating" src="https://placehold.co/400x400/1c2722/11d483?text=Feed+Item+4"/>
+<div class="absolute inset-0 bg-black/60 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center gap-6 text-white">
+<div class="flex items-center gap-1"><span class="material-symbols-outlined">favorite</span> 3.1k</div>
+<div class="flex items-center gap-1"><span class="material-symbols-outlined">mode_comment</span> 204</div>
+</div>
+</a>
+</div>
+<div class="mt-12 text-center">
+<button class="bg-transparent border border-gray-600 hover:border-primary text-white px-8 py-3 rounded-lg text-sm font-bold uppercase tracking-wide transition-all hover:text-primary">
+                    Load More Content
+                </button>
+</div>
+</div>
+</section>
+<!-- Newsletter / CTA -->
+<section id="join" class="bg-primary py-20 relative overflow-hidden scroll-mt-20">
+<div class="absolute inset-0 bg-black/10 opacity-10"></div>
+<div class="max-w-4xl mx-auto px-4 relative z-10 text-center">
+<h2 class="text-background-dark text-4xl md:text-5xl font-black mb-6 uppercase tracking-tight">Don't Miss The Call</h2>
+<p class="text-background-dark/80 text-lg md:text-xl font-medium mb-10 max-w-2xl mx-auto">
+                Join 15,000+ warriors receiving weekly tactics on mindset, resilience, and physical domination.
+            </p>
+<form class="flex flex-col sm:flex-row gap-4 max-w-lg mx-auto">
+<input class="flex-grow px-6 py-4 rounded-lg border-2 border-background-dark/10 bg-white/90 focus:outline-none focus:border-background-dark text-background-dark placeholder-gray-500 font-medium" placeholder="Enter your email address" type="email"/>
+<button class="bg-background-dark text-white px-8 py-4 rounded-lg font-bold uppercase tracking-wider hover:bg-black transition-colors shadow-lg" type="button">
+                    Subscribe
+                </button>
+</form>
+<p class="text-background-dark/60 text-xs mt-4 font-medium">No spam. Only grit.</p>
+</div>
+</section>
+<!-- Footer -->
+<footer class="bg-background-dark border-t border-white/10 pt-16 pb-8">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+<div class="col-span-1 md:col-span-2">
+<div class="flex items-center gap-3 mb-6">
+            <div class="p-1">
+                <img src="images/logo.jpeg" alt="Irish Mindset Warrior Logo" class="h-10 w-auto rounded-full object-cover border-2 border-primary">
+            </div>
+            <span class="text-white text-xl font-black tracking-tighter uppercase">Irish Mindset <span class="text-primary">Warrior</span></span>
+          </div>
+<p class="text-gray-400 max-w-sm mb-6">
+                        Forging unbreakable spirits since 2018. We provide the tools, you provide the sweat. Based in Dublin, inspiring the world.
+                    </p>
+<div class="flex gap-4">
+<a class="w-10 h-10 rounded-full bg-surface-dark flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all" href="#">
+<!-- Social Icon placeholder (using letter for simplicity as mat symbols doesn't have brands) -->
+<span class="font-bold">IG</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-dark flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all" href="#">
+<span class="font-bold">YT</span>
+</a>
+<a class="w-10 h-10 rounded-full bg-surface-dark flex items-center justify-center text-gray-400 hover:text-white hover:bg-primary transition-all" href="#">
+<span class="font-bold">X</span>
+</a>
+</div>
+</div>
+<div>
+<h4 class="text-white font-bold uppercase tracking-wider mb-6">Programs</h4>
+<ul class="space-y-3">
+<li><a class="text-gray-400 hover:text-primary transition-colors" href="#">Iron Mind 90-Day</a></li>
+<li><a class="text-gray-400 hover:text-primary transition-colors" href="#">Warrior Fitness</a></li>
+<li><a class="text-gray-400 hover:text-primary transition-colors" href="#">Corporate Resilience</a></li>
+<li><a class="text-gray-400 hover:text-primary transition-colors" href="#">1-on-1 Mentorship</a></li>
+</ul>
+</div>
+<div>
+<h4 class="text-white font-bold uppercase tracking-wider mb-6">Company</h4>
+<ul class="space-y-3">
+<li><a class="text-gray-400 hover:text-primary transition-colors" href="#">About Cian</a></li>
+<li><a class="text-gray-400 hover:text-primary transition-colors" href="#">Speaking Requests</a></li>
+<li><a class="text-gray-400 hover:text-primary transition-colors" href="#">Contact</a></li>
+<li><a class="text-gray-400 hover:text-primary transition-colors" href="#">Privacy Policy</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-gray-500 text-sm">© 2026 Irish Mindset Warrior. All rights reserved.</p>
+<div class="flex items-center gap-2 text-gray-500 text-sm">
+    <span>Made by:</span>
+    <a href="http://thefreewebsitewizards.com/" target="_blank" class="text-primary hover:text-white transition-colors font-bold">The free websites wizards</a>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
